@@ -1,0 +1,11 @@
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\bin\Debug\net8.0\WebApplication1.Domain.deps.json
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\bin\Debug\net8.0\WebApplication1.Domain.dll
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\bin\Debug\net8.0\WebApplication1.Domain.pdb
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\obj\Debug\net8.0\WebApplication1.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\obj\Debug\net8.0\WebApplication1.Domain.AssemblyInfoInputs.cache
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\obj\Debug\net8.0\WebApplication1.Domain.AssemblyInfo.cs
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\obj\Debug\net8.0\WebApplication1.Domain.csproj.CoreCompileInputs.cache
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\obj\Debug\net8.0\WebApplication1.Domain.dll
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\obj\Debug\net8.0\refint\WebApplication1.Domain.dll
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\obj\Debug\net8.0\WebApplication1.Domain.pdb
+C:\Users\phuc.pham\source\repos\WebApplication1\WebApplication1.Domain\obj\Debug\net8.0\ref\WebApplication1.Domain.dll
